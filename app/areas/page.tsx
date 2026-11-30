@@ -78,7 +78,7 @@ export default function AreasPage() {
 
       <section className="relative bg-brand py-20 overflow-hidden">
         <video
-          className="absolute inset-0 w-full h-full object-cover opacity-45 motion-reduce:hidden"
+          className="absolute inset-0 w-full h-full object-cover object-[center_85%] opacity-45 motion-reduce:hidden"
           src="/videos/areas-shower.mp4"
           poster="/images/areas-shower-poster.jpg"
           autoPlay
