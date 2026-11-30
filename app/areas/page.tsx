@@ -53,7 +53,8 @@ const additionalAreas = [
   "Claygate", "Long Ditton", "Thames Ditton", "East Molesey",
   "West Molesey", "Hampton", "Sunbury-on-Thames", "Chertsey",
   "Egham", "Virginia Water", "Leatherhead",
-  "Cranleigh", "West Horsley", "Godalming", "Albury", "Haslemere",
+  "Cranleigh", "West Horsley", "East Horsley", "Godalming", "Albury", "Haslemere",
+  "Farnham", "Chiswick", "Oxshott",
 ];
 
 export default function AreasPage() {
