@@ -35,7 +35,7 @@ export default function AboutPage() {
       {/* Hero */}
       <section className="relative bg-brand py-20 overflow-hidden">
         <video
-          className="absolute inset-0 w-full h-full object-cover opacity-30 motion-reduce:hidden"
+          className="absolute inset-0 w-full h-full object-cover opacity-45 motion-reduce:hidden"
           src="/videos/about-shower.mp4"
           poster="/images/about-shower-poster.jpg"
           autoPlay

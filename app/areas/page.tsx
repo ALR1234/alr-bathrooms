@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { MapPin, ArrowRight, Phone } from "lucide-react";
 
@@ -78,13 +77,16 @@ export default function AreasPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
       <section className="relative bg-brand py-20 overflow-hidden">
-        <Image
-          src="/images/bathroom-15.jpg"
-          alt="Marble-effect bathroom installed by ALR Bathrooms in Surrey"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover opacity-20"
+        <video
+          className="absolute inset-0 w-full h-full object-cover opacity-45 motion-reduce:hidden"
+          src="/videos/areas-shower.mp4"
+          poster="/images/areas-shower-poster.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-hidden="true"
         />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-bold tracking-widest uppercase text-[#C9A97A] mb-3">Coverage</p>
