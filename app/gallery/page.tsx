@@ -12,6 +12,22 @@ export const metadata: Metadata = {
 
 const images = [
   {
+    src: "/images/bathroom-36.jpg",
+    aspect: "1080 / 1440",
+    alt: "Bath shower with blush handmade wall tiles over a deep burgundy tiled dado, exposed brushed brass thermostatic shower with rose head and handset, illuminated niche and brass-framed bath screen beside botanical wallpaper",
+    title: "Blush & Burgundy Bathroom — Shower",
+    location: "Clapham",
+    detail: "Exposed brushed brass shower · Rose head & handset · Blush handmade tiles · Burgundy tiled dado · Illuminated niche · Brass-framed screen",
+  },
+  {
+    src: "/images/bathroom-37.jpg",
+    aspect: "1080 / 1440",
+    alt: "Bathroom with rectangular white bath, blush handmade wall tiles above deep burgundy square tiles, dark shaker vanity with brass mono tap and ceramic levers, brass extending mirror and sash window",
+    title: "Blush & Burgundy Bathroom — Full View",
+    location: "Clapham",
+    detail: "Rectangular bath · Dark shaker vanity · Brass mono tap · Brass extending mirror · Two-tone tiling · Sash window",
+  },
+  {
     src: "/images/bathroom-32.jpg",
     alt: "Shower room with sage green vertical gloss tiles, brushed brass rain shower, backlit pill-shaped brass mirror and oak vanity with gold tap",
     title: "Sage Green & Brass Shower Room",

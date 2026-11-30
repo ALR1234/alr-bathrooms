@@ -78,13 +78,13 @@ export default function ProcessPage() {
     <>
       <section className="relative bg-brand py-20 overflow-hidden">
         <Image
-          src="/images/process-inspiration.jpg"
+          src="/images/process-tiles.jpg"
           alt=""
           aria-hidden="true"
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[center_55%] opacity-50"
+          className="object-cover object-[center_60%] opacity-50"
         />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-bold tracking-widest uppercase text-[#C9A97A] mb-3">How It Works</p>

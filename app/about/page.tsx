@@ -34,13 +34,16 @@ export default function AboutPage() {
     <>
       {/* Hero */}
       <section className="relative bg-brand py-20 overflow-hidden">
-        <Image
-          src="/images/bathroom-22.jpg"
-          alt="Teal brick-tiled bathroom with brass rain shower"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover opacity-30"
+        <video
+          className="absolute inset-0 w-full h-full object-cover opacity-30 motion-reduce:hidden"
+          src="/videos/about-shower.mp4"
+          poster="/images/about-shower-poster.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-hidden="true"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-brand/80 via-brand/40 to-transparent" />
         <div className="absolute top-0 left-0 right-0 h-1 bg-[#C9A97A]" />
