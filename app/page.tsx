@@ -420,6 +420,17 @@ export default function HomePage() {
               </div>
             ))}
           </div>
+          <div className="text-center mt-10">
+            <a
+              href="https://share.google/hys1KmddJdvYXyMQR"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-white border border-[#EDEAE3] hover:border-[#C9A97A] text-brand font-bold px-6 py-3 rounded-xl shadow-sm transition-colors"
+            >
+              <Star size=15 className="fill-[#C9A97A] text-[#C9A97A]" />
+              Read our reviews on Google <ArrowRight size=14 />
+            </a>
+          </div>
         </div>
       </section>
 
