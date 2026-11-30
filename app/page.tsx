@@ -15,14 +15,10 @@ import {
 } from "lucide-react";
 
 const galleryImages = [
-  { src: "/images/bathroom-21.jpg", alt: "Spacious family bathroom with Calacatta marble tiles, bold star-pattern floor, fluted oak floating vanity, round backlit mirror and gold tap", title: "Star-Floor Family Bathroom", location: "Epsom", detail: "Calacatta marble · Star-pattern floor tiles · Fluted oak vanity · Gold tap · Round backlit mirror" },
-  { src: "/images/bathroom-20.jpg", alt: "Close-up of a running brushed brass tall monobloc tap beside a round white vessel sink with marble-tiled splashback", title: "Star-Floor Family Bathroom — Tap Detail", location: "Epsom", detail: "Brushed brass tap · Round vessel sink · Marble tiling · Warm wall lighting" },
-  { src: "/images/bathroom-6.jpg", alt: "Victorian cloakroom with wall panelling, brass oval mirror, gold heated towel rail and chevron marble floor", title: "Victorian Cloakroom", location: "Wimbledon", detail: "Wall panelling · Brass fittings · Chevron marble floor · Gold towel rail" },
-  { src: "/images/bathroom-3.jpg", alt: "Rose marble bathroom with brass rain shower and dark vanity unit", title: "Rose Marble & Brass", location: "Wimbledon", detail: "Rose onyx marble · Brass rain shower · Chevron floor tiles" },
-  { src: "/images/bathroom-9.jpg", alt: "Floating white vanity unit with mirrored cabinet, wall-mounted taps and wall-hung WC", title: "Minimalist Floating Vanity", location: "Sunbury-on-Thames", detail: "Floating vanity · Mirrored cabinet · Wall-mounted taps · Wall-hung WC" },
-  { src: "/images/bathroom-10.jpg", alt: "Full bathroom with floating vanity, under-unit LED lighting, bath with shower screen and chrome towel rail", title: "Contemporary Family Bathroom", location: "Sunbury-on-Thames", detail: "LED under-vanity lighting · Bath with shower screen · Chrome towel rail · Skylights" },
-  { src: "/images/bathroom-11.jpg", alt: "Walk-in shower with rain head and hand shower over bath, bifold glass screen and large format tiles", title: "Bath & Shower Combo", location: "Sunbury-on-Thames", detail: "Bifold shower screen · Rain shower head · Hand shower · Large format tiles" },
-  { src: "/images/bathroom-22.jpg", alt: "Bathroom with deep teal vertical brick tiles, bath with folding glass screen, brass overhead rain shower and brass mixer taps", title: "Teal Brick & Brass Bathroom", location: "Surbiton", detail: "Deep teal vertical tiles · Brass rain shower · Fold-over glass screen · Niche shelf" },
+  { src: "/images/bathroom-38.jpg", aspect: "1179 / 1572", alt: "Shower room with close-coupled WC, round basin on a dark fluted pedestal with brushed nickel tap, backlit LED mirror, sliding glass shower door and geometric tiles", title: "Blush Pink Shower Room", location: "Kingston upon Thames", detail: "Fluted pedestal basin · Backlit LED mirror · Sliding glass shower · Geometric tiles · Brushed nickel fittings" },
+  { src: "/images/bathroom-36.jpg", aspect: "1080 / 1440", alt: "Bath shower with blush handmade wall tiles over a deep burgundy tiled dado, exposed brushed brass thermostatic shower with rose head and handset, illuminated niche and brass-framed bath screen", title: "Blush & Burgundy Bathroom", location: "Clapham", detail: "Exposed brushed brass shower · Blush handmade tiles · Burgundy tiled dado · Illuminated niche" },
+  { src: "/images/bathroom-33.jpg", aspect: "1179 / 1838", alt: "Dusky pink bathroom with roll-top clawfoot bath beneath a sash window, Calacatta Viola marble tiling and brass heated towel rails", title: "Pink & Viola Marble Bathroom", location: "Weybridge", detail: "Roll-top clawfoot bath · Calacatta Viola marble · Brass towel rails · Dusky pink walls" },
+  { src: "/images/bathroom-39.jpg", aspect: "1179 / 1572", alt: "Shower room with sage green vertical gloss tiles, brushed brass rain shower and slide rail, backlit pill-shaped brass mirror and oak vanity with gold tap", title: "Sage Green & Brass Shower Room", location: "Ascot", detail: "Sage green gloss tiles · Brushed brass rain shower · Backlit pill mirror · Oak vanity · Gold tap" },
 ];
 
 export const metadata: Metadata = {
@@ -346,7 +342,7 @@ export default function HomePage() {
       {/* ── PROCESS ── */}
       <section className="relative py-20 bg-brand overflow-hidden">
         <Image
-          src="/images/bathroom-17.jpg"
+          src="/images/bathroom-35.jpg"
           alt=""
           aria-hidden="true"
           fill
@@ -459,8 +455,17 @@ export default function HomePage() {
       </section>
 
       {/* ── CTA STRIP ── */}
-      <section className="py-16 bg-[#C9A97A]">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="relative py-16 bg-[#C9A97A] overflow-hidden">
+        <Image
+          src="/images/bathroom-37.jpg"
+          alt=""
+          aria-hidden="true"
+          fill
+          sizes="100vw"
+          className="object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-[#C9A97A]/80" />
+        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl lg:text-4xl font-black text-white mb-4">
             Ready to Transform Your Bathroom?
           </h2>
