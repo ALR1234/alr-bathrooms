@@ -80,7 +80,7 @@ export default function Footer() {
                 className="mt-3 flex items-center gap-2 text-sm text-[#8B8FA0] hover:text-[#C9A97A] transition-colors group"
               >
                 <div className="w-8 h-8 rounded-lg bg-[#2A3355] group-hover:bg-[#C9A97A] flex items-center justify-center transition-colors">
-                  <Star size=15 className="text-[#C9A97A] group-hover:text-white transition-colors" />
+                  <Star size={15} className="text-[#C9A97A] group-hover:text-white transition-colors" />
                 </div>
                 Google reviews
               </a>
