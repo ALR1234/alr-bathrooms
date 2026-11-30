@@ -342,7 +342,7 @@ export default function HomePage() {
       {/* ── PROCESS ── */}
       <section className="relative py-20 bg-brand overflow-hidden">
         <Image
-          src="/images/bathroom-17.jpg"
+          src="/images/bathroom-35.jpg"
           alt=""
           aria-hidden="true"
           fill
