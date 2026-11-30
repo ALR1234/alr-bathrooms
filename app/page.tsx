@@ -69,23 +69,21 @@ const stats = [
   { value: "Free", label: "Estimates" },
 ];
 
+// Real Google reviews, copied word for word from the ALR Bathrooms Google Business Profile
 const reviews = [
   {
-    name: "Sarah T.",
-    location: "Cobham, Surrey",
-    text: "ALR transformed our tired bathroom into something truly stunning. The attention to detail was exceptional — every tile perfectly placed, every fitting immaculate. Couldn't recommend more highly.",
+    name: "Millie Clarke",
+    text: "Alex did a great job on my bathroom - his quote was fair, he talked me through the options carefully and the bathroom was delivered on time, and within budget - with no unexpected charges. He also took the time to talk me through the different options available to ensure we got the right look and feel for the bathroom",
     stars: 5,
   },
   {
-    name: "James R.",
-    location: "Richmond",
-    text: "From the first design meeting to the final day on site, the process was completely stress-free. Professional, tidy and the result is beyond what we imagined. Worth every penny.",
+    name: "Aaron King",
+    text: "Me and my wife were getting our house renovated and we used ALR for our new bathrooms. I was away for work most of the time and the team were absolutely amazing at communicating with myself and my wife about our vision etc. they made us feel so comfortable and also gave some great advice along the way! Efficient and transparent 10/10 Would definitely call on them again. 👌🏼",
     stars: 5,
   },
   {
-    name: "Claire W.",
-    location: "Esher",
-    text: "We've had two bathrooms done by ALR now. Both times the quality has been outstanding and the whole team is friendly, reliable and genuinely talented. Our go-to for any future projects.",
+    name: "Sharron Ryan",
+    text: "Professional and excellent service and work. Clean and tidy. I was amazed by the care taken. Honestly the best service I have had from someone doing work in my home. Fairly priced too. I absolutely highly recommend.",
     stars: 5,
   },
 ];
@@ -123,7 +121,7 @@ export default function HomePage() {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "5",
-      reviewCount: "47",
+      reviewCount: "9",
     },
   };
 
@@ -395,7 +393,7 @@ export default function HomePage() {
                   <Star key={i} size={18} className="fill-[#C9A97A] text-[#C9A97A]" />
                 ))}
               </div>
-              <span className="text-sm text-[#8B8FA0] font-medium">5.0 · 47 reviews on Google</span>
+              <span className="text-sm text-[#8B8FA0] font-medium">5.0 · 9 reviews on Google</span>
             </div>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
@@ -406,10 +404,7 @@ export default function HomePage() {
                 <div className="border-t border-[#EDEAE3] pt-4 flex items-center justify-between">
                   <div>
                     <div className="font-bold text-sm text-brand">{r.name}</div>
-                    <div className="text-xs text-[#8B8FA0] flex items-center gap-1 mt-0.5">
-                      <MapPin size={10} />
-                      {r.location}
-                    </div>
+                    <div className="text-xs text-[#8B8FA0] mt-0.5">Google review</div>
                   </div>
                   <div className="flex gap-0.5">
                     {[...Array(r.stars)].map((_, i) => (
@@ -419,6 +414,17 @@ export default function HomePage() {
                 </div>
               </div>
             ))}
+          </div>
+          <div className="text-center mt-10">
+            <a
+              href="https://share.google/hys1KmddJdvYXyMQR"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-white border border-[#EDEAE3] hover:border-[#C9A97A] text-brand font-bold px-6 py-3 rounded-xl shadow-sm transition-colors"
+            >
+              <Star size={15} className="fill-[#C9A97A] text-[#C9A97A]" />
+              Read our reviews on Google <ArrowRight size={14} />
+            </a>
           </div>
         </div>
       </section>

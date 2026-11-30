@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, Mail, MapPin, Clock, Instagram } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Instagram, Star } from "lucide-react";
 
 const services = [
   { label: "Bathroom Installation", href: "/services/bathroom-installation" },
@@ -72,6 +72,17 @@ export default function Footer() {
                   <Instagram size={15} className="text-[#C9A97A] group-hover:text-white transition-colors" />
                 </div>
                 @alrbathrooms
+              </a>
+              <a
+                href="https://share.google/hys1KmddJdvYXyMQR"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 flex items-center gap-2 text-sm text-[#8B8FA0] hover:text-[#C9A97A] transition-colors group"
+              >
+                <div className="w-8 h-8 rounded-lg bg-[#2A3355] group-hover:bg-[#C9A97A] flex items-center justify-center transition-colors">
+                  <Star size={15} className="text-[#C9A97A] group-hover:text-white transition-colors" />
+                </div>
+                Google reviews
               </a>
             </div>
           </div>
