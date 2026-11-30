@@ -455,8 +455,17 @@ export default function HomePage() {
       </section>
 
       {/* ── CTA STRIP ── */}
-      <section className="py-16 bg-[#C9A97A]">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="relative py-16 bg-[#C9A97A] overflow-hidden">
+        <Image
+          src="/images/bathroom-37.jpg"
+          alt=""
+          aria-hidden="true"
+          fill
+          sizes="100vw"
+          className="object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-[#C9A97A]/80" />
+        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl lg:text-4xl font-black text-white mb-4">
             Ready to Transform Your Bathroom?
           </h2>
