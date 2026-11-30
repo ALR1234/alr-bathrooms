@@ -138,7 +138,7 @@ export default function HomePage() {
       <section className="relative bg-brand overflow-hidden">
         <div className="absolute inset-0 bg-[url('/images/hero-shower-poster.jpg')] bg-cover bg-center opacity-40" />
         <video
-          className="absolute inset-0 w-full h-full object-cover opacity-40 motion-reduce:hidden"
+          className="absolute inset-0 w-full h-full object-cover opacity-55 motion-reduce:hidden"
           src="/videos/hero-shower.mp4"
           poster="/images/hero-shower-poster.jpg"
           autoPlay
