@@ -43,6 +43,14 @@ const images = [
     detail: "Backlit LED mirror · Round basin on fluted pedestal · Brushed nickel tap · Geometric tiled shower · Illuminated niche",
   },
   {
+    src: "/images/bathroom-38.jpg",
+    aspect: "1179 / 1572",
+    alt: "Shower room with close-coupled WC, round basin on a dark fluted pedestal with brushed nickel tap, backlit LED mirror, sliding glass shower door, geometric tiles, brushed nickel handset and illuminated niche",
+    title: "Blush Pink Shower Room — Full View",
+    location: "Kingston upon Thames",
+    detail: "Fluted pedestal basin · Backlit LED mirror · Sliding glass shower · Geometric tiles · Brushed nickel handset · Illuminated niche",
+  },
+  {
     src: "/images/bathroom-33.jpg",
     aspect: "1179 / 1838",
     alt: "Dusky pink bathroom with roll-top clawfoot bath beneath a sash window, Calacatta Viola marble tiling and brass heated towel rails",
